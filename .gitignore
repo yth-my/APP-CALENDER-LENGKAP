@@ -1,4 +1,4 @@
-# Android
+# Android / Gradle
 *.iml
 .gradle/
 .kotlin/
@@ -6,14 +6,19 @@ local.properties
 /.idea/
 .DS_Store
 /build/
+app/build/
 captures/
 .externalNativeBuild/
 .cxx/
+
+# Web
+web/node_modules/
 
 # Kunci & rahasia — jangan pernah diunggah
 *.jks
 *.keystore
 keystore.properties
+.keystore-pass
 .env
 
 # Hasil build

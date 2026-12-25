@@ -1,1 +1,81 @@
-{"hijriah":{"basis":"Kalender resmi Kemenag RI","jangkar":[{"hijriah":"1 Muharam 1448","masehi":"2026-06-16"},{"hijriah":"12 Rabiulawal 1448 (Maulid)","masehi":"2026-08-25"},{"hijriah":"21 Jumadilakhir 1448","masehi":"2026-12-01"},{"hijriah":"29 Jumadilakhir 1448","masehi":"2026-12-09"},{"hijriah":"1 Rajab 1448","masehi":"2026-12-10"}],"koreksi":"+1 hari dari hisab tabular mulai 1448 H"},"jadwal_salat":{"contoh_2026_12_09":{"Ashar":"15.11","Isya":"19.14","Maghrib":"17.58","Subuh":"04.04","Syuruq":"05.25","Zuhur":"11.44"},"kriteria":"Kemenag","lokasi":"Tanjungsari Timur, Kec. Cikaum, Kab. Subang"},"neptu_aksara_hanacaraka":{"Ba":2,"Ca":3,"Da":3,"Dha":6,"Ga":4,"Ha":6,"Ja":3,"Ka":5,"La":5,"Ma":5,"Na":2,"Nga":3,"Nya":9,"Pa":9,"Ra":9,"Sa":8,"Ta":5,"Tha":9,"Wa":3,"Ya":9},"neptu_hari":{"Jumat":6,"Kamis":8,"Minggu":5,"Rabu":7,"Sabtu":9,"Selasa":3,"Senin":4},"neptu_pasaran":{"Kliwon":8,"Legi":5,"Pahing":9,"Pon":7,"Wage":4},"pasaran_anchor":{"date":"1945-08-17","pasaran":"Legi","weekday":"Jumat"}}
+{
+  "hijriah": {
+    "basis": "Kalender resmi Kemenag RI",
+    "koreksi": "+1 hari dari hisab tabular mulai 1448 H",
+    "jangkar": [
+      {
+        "hijriah": "1 Muharam 1448",
+        "masehi": "2026-06-16"
+      },
+      {
+        "hijriah": "29 Jumadilakhir 1448",
+        "masehi": "2026-12-09",
+        "weton": "Rabu Kliwon"
+      },
+      {
+        "hijriah": "1 Rajab 1448",
+        "masehi": "2026-12-10"
+      }
+    ]
+  },
+  "pasaran_anchor": {
+    "date": "1945-08-17",
+    "weekday": "Jumat",
+    "pasaran": "Legi"
+  },
+  "sunda": {
+    "basis": "Kala Surya Saka Sunda",
+    "patokan": "1 Kasa tahun 1 = 23 Desember 78 M",
+    "cek": "3 Kasa 1949 = Jumat Legi 25 Desember 2026"
+  },
+  "neptu_hari": {
+    "Minggu": 5,
+    "Senin": 4,
+    "Selasa": 3,
+    "Rabu": 7,
+    "Kamis": 8,
+    "Jumat": 6,
+    "Sabtu": 9
+  },
+  "neptu_pasaran": {
+    "Legi": 5,
+    "Pahing": 9,
+    "Pon": 7,
+    "Wage": 4,
+    "Kliwon": 8
+  },
+  "neptu_aksara_hanacaraka": {
+    "Ha": 6,
+    "Na": 2,
+    "Ca": 3,
+    "Ra": 9,
+    "Ka": 5,
+    "Da": 3,
+    "Ta": 5,
+    "Sa": 8,
+    "Wa": 3,
+    "La": 5,
+    "Pa": 9,
+    "Dha": 6,
+    "Ja": 3,
+    "Ya": 9,
+    "Nya": 9,
+    "Ma": 5,
+    "Ga": 4,
+    "Ba": 2,
+    "Tha": 9,
+    "Nga": 3
+  },
+  "jadwal_salat": {
+    "kriteria": "Kemenag (Subuh 20 derajat, Isya 18 derajat, Ashar Syafi'i)",
+    "lokasi_cadangan": "Tanjungsari Timur, Kec. Cikaum, Kab. Subang",
+    "contoh_2026_12_09_koordinat_patokan": {
+      "Subuh": "04.04",
+      "Syuruq": "05.25",
+      "Zuhur": "11.44",
+      "Ashar": "15.11",
+      "Maghrib": "17.58",
+      "Isya": "19.14"
+    }
+  }
+}

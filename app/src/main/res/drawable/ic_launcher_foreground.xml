@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kalender sederhana: badan krem, kepala teal, titik pasaran emas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFDF6"
+        android:pathData="M28,30 h52 a6,6 0 0 1 6,6 v40 a6,6 0 0 1 -6,6 h-52 a6,6 0 0 1 -6,-6 v-40 a6,6 0 0 1 6,-6 z"/>
+    <path android:fillColor="#0E6B5E"
+        android:pathData="M22,36 a6,6 0 0 1 6,-6 h52 a6,6 0 0 1 6,6 v10 h-64 z"/>
+    <path android:fillColor="#C9A227"
+        android:pathData="M36,24 h6 v14 h-6 z M66,24 h6 v14 h-6 z"/>
+    <path android:fillColor="#0E6B5E"
+        android:pathData="M33,56 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M54,56 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M75,56 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M33,70 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M75,70 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+    <path android:fillColor="#C0392B"
+        android:pathData="M54,70 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"/>
+</vector>

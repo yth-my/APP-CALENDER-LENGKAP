@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KalenderLengkap" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FBF6EA</item>
+        <item name="android:statusBarColor">#0E6B5E</item>
+    </style>
+</resources>
