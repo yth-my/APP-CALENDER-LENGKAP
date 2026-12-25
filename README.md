@@ -56,3 +56,12 @@ ditandatangani. Signing rilis hanya dari environment variable
 **Keystore dan kata sandinya tidak pernah masuk repo ini.**
 
 Detail: `docs/SPESIFIKASI.md`.
+
+## Versi web (GitHub Pages)
+Folder `docs/` berisi versi web statis yang sama dengan APK v1.0
+(`index.html` + `app.js` + `app.css`, tanpa Jekyll). Setelah GitHub Pages
+diaktifkan (Settings > Pages > Deploy from a branch > `main` > `/docs`),
+versi web bisa dibuka di https://yth-my.github.io/APP-CALENDER-LENGKAP/
+Versi web sama jujurnya dengan APK: hasil Primbon/Hanacaraka/Jodoh hanya
+tampil di layar, tidak diarsipkan ke spreadsheet. Bila mengubah `web/src`,
+bangun ulang bundle lalu salin `app/src/main/assets/www/*` ke `docs/`.
